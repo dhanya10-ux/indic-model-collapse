@@ -2,7 +2,7 @@
 
 A controlled recursive-training experiment on **English, Hindi, Marathi and Telugu**. ADNN course project, Mahindra University.
 
-**Team:** Dandu Ashish Varma, Jandhyala Dhanya, Lohith, Siddhu
+**Team:** Dandu Ashish Varma, Jandhyala Dhanya, Lohith, Siddharth
 
 ## What we did
 Each language got the same 2 million words of cleaned Wikipedia and the same model (Qwen2.5-0.5B, full fine-tuning). We trained it on its own generated text for five generations and measured bits per character (BPC) on the parallel FLORES+ test set. Higher BPC is worse.
